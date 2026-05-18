@@ -21,4 +21,4 @@ O sistema é dividido em pacotes para garantir a organização e modularidade do
 1. Certifique-se de ter o **JDK** instalado em sua máquina.
 2. Clone o repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/sistema-compra-online.git](https://github.com/seu-usuario/sistema-compra-online.git)
+   git clone [https://github.com/RickAlcAL/Sistemas_De_Compras_Online.git](https://github.com/RickAlcAL/Sistemas_De_Compras_Online.git)
